@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pdf2markdown للغة APL
 
 مكتبة pdf2markdown للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pdf2markdown`.
